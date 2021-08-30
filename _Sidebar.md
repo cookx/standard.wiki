@@ -10,7 +10,7 @@
 * 代码规范化
   * 基础语言规范
     - [HTML规范](HTML规范)
-    - [HTML-Vue规范](html-vue)
+    - [HTML-Vue规范](html-vue规范)
     - [CSS 规范](css)
     - [CSS-BEM 规范](css-bem)
     - [JavaScript 规范](js)
