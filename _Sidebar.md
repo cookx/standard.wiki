@@ -3,54 +3,37 @@
   - [技术选型公约](技术选型公约)
 * 开发流程
   - [技术需求撰写规范](技术需求撰写规范)
-* 代码仓库规范
-  - [Gitlab 使用规范](Gitlab使用规范)
-  - [Git 版本管理规范](Git版本管理规范)
-  - [Git 提交信息规范](Git提交信息规范)
-* 代码规范化
-  * 基础语言规范
-    - [HTML规范](HTML规范)
-    - [HTML-Vue规范](html-vue规范)
-    - [CSS 规范](css)
-    - [CSS-BEM 规范](css-bem)
-    - [JavaScript 规范](javascript)
-    - TypeScript 规范
-    - Node.js 规范
-  * 预编译器规范
-    - Pug 规范
-    - Stylus 规范
+* 基础语言规范
+  - [HTML规范](HTML规范) + 预编译器 Pug 规范
+  - [HTML-Vue规范](html-vue规范)
+  - [CSS 规范](css) + 预编译器 Stylus 规范
+  - [CSS-BEM 规范](css-bem)
+  - [JavaScript 规范](javascript)
+  - TypeScript 规范
+  - Node.js 规范
+* 代码编写规范
+  - [代码注释规范](code-comment)
+  - [代码检测规范](code-lint)
+  - 编辑器使用推荐-VSCode
+
+ 
   * 框架语言规范
     - HTML-Vue 规范
     - Vue 规范
     - Egg.js 规范
     - Nest.js 规范
-  * 代码编写规范
-    - [代码注释规范](code-comment)
-    - [代码检测规范](code-lint)
-    - 编辑器使用推荐-VSCode
 
-* 框架规范化
-  * 项目目录结构规范
-    - Vue 项目目录结构规范
-    - Nuxt 项目目录结构规范
-    - mpvue 项目目录结构规范
-    - Cordova 项目目录结构规范
-    - Flutter 项目目录结构规范
-    - Node 项目目录结构规范
-  * 脚手架
-    - 命令行
-    - 可视化
-  * 框架模板
-    - web：Vue-template
-    - web：Nuxt-template
-    - 小程序：mpvue-template
-    - hybird：Cordova-template
-    - native：Flutter-template
-    - node：Egg-template
-    - node：Nest-template
-  * 组件/插件/中间件开发模板
-    - js-plugin-template
-    - Vue-component-template
+
+* 框架规范
+  - Vue 框架规范（HTML-Vue、Vue目录结构、template模板）
+  - Nuxt 框架规范（Nuxt目录结构、template模板）
+  - mpvue 框架规范（mpvue目录结构、template模板）
+  - Cordova 框架规范（Cordova目录结构、template模板）
+  - Flutter 框架规范（Flutter目录结构、template模板）
+  - Nest.js 框架规范（Nest目录结构、template模板）
+  - SpringBoot 框架规范（SpringBoot目录结构、template模板）
+  - 脚手架规范（命令行、可视化）
+  - 组件/插件/中间件开发模板(js-plugin/Vue-component)
 * 组件规范化
   - [NPM 包管理规范](npm-package)
   - [NPM 私服使用规范](npm-private-server)
@@ -77,6 +60,10 @@
   - [应用错误监控与报警](test-client-error-monitor)
   - 单元测试 待扩充
   - 集成测试 待扩充
+* 代码仓库规范
+  - [Gitlab 使用规范](Gitlab使用规范)
+  - [Git 版本管理规范](Git版本管理规范)
+  - [Git 提交信息规范](Git提交信息规范)
 * 集成发布规范化
   - 开发流程规范
   - 构建与发布规范
