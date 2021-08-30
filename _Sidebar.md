@@ -37,7 +37,7 @@
   - Flutter 组件库
   - Egg.js 中间件
   - Nest 中间件
-* 数据结构规范
+* 数据规范
   - [JavaScript 数据结构规范](data-structure)
   - [REATful API 规范](data-restful-api)
   - 数据存储规范
