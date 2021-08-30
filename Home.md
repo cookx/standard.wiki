@@ -2,7 +2,7 @@ Welcome to the standard wiki!
 - [ ] 代码仓库同步wiki
 - [ ] 路由同步规则
 - [ ] wiki 自动同步代码仓库 action，每日定时
-- [ ] gitbook 重复检测
+- [x] gitbook 重复检测
 - [ ] 语雀重复检测
 - [ ] confluence 重复检测
 - [ ] it仓库同步检测
