@@ -1,4 +1,4 @@
-### 技术团队开发规范。Standards for development team.  
+### 开发规范 
 - 公约
   - [技术选型公约](技术选型公约)
 - 项目
