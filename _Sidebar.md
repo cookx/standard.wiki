@@ -25,8 +25,8 @@
     - Egg.js 规范
     - Nest.js 规范
   * 代码编写规范
-    - [代码注释规范](code-comment.md)
-    - [代码检测规范](code-lint.md)
+    - [代码注释规范](code-comment)
+    - [代码检测规范](code-lint)
     - 编辑器使用推荐-VSCode
 
 * 框架规范化
