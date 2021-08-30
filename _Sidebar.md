@@ -15,15 +15,6 @@
   - [代码注释规范](code-comment)
   - [代码检测规范](code-lint)
   - 编辑器使用推荐-VSCode
-
- 
-  * 框架语言规范
-    - HTML-Vue 规范
-    - Vue 规范
-    - Egg.js 规范
-    - Nest.js 规范
-
-
 * 框架规范
   - Vue 框架规范（HTML-Vue、Vue目录结构、template模板）
   - Nuxt 框架规范（Nuxt目录结构、template模板）
@@ -34,7 +25,7 @@
   - SpringBoot 框架规范（SpringBoot目录结构、template模板）
   - 脚手架规范（命令行、可视化）
   - 组件/插件/中间件开发模板(js-plugin/Vue-component)
-* 组件规范化
+* 组件规范
   - [NPM 包管理规范](npm-package)
   - [NPM 私服使用规范](npm-private-server)
   - JavaScript 插件：JS 工具函数 / Fetch / Cordova-plugins / 短信发送
@@ -46,9 +37,7 @@
   - Flutter 组件库
   - Egg.js 中间件
   - Nest 中间件
-
-* 数据结构规范化
-
+* 数据结构规范
   - [JavaScript 数据结构规范](data-structure)
   - [REATful API 规范](data-restful-api)
   - 数据存储规范
