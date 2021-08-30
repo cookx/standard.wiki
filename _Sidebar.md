@@ -13,7 +13,7 @@
     - [HTML-Vue规范](html-vue规范)
     - [CSS 规范](css)
     - [CSS-BEM 规范](css-bem)
-    - [JavaScript 规范](js)
+    - [JavaScript 规范](javascript)
     - TypeScript 规范
     - Node.js 规范
   * 预编译器规范
