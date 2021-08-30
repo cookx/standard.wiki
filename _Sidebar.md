@@ -1,22 +1,13 @@
-### 开发规范 
-- 公约
+### 开发规范 [旧版入口](https://standard.zhangling.me)
+* 公约
   - [技术选型公约](技术选型公约)
-- 项目
+* 代码仓库规范
+  - [Gitlab 使用规范](Gitlab使用规范)
+  - [Git 版本管理规范](Git版本管理规范)
+  - [Git 提交信息规范](Git提交信息规范)
+* 开发流程
   - [技术需求撰写规范](技术需求撰写规范)
 
-
-
-[旧版入口](https://standard.zhangling.me)
-
-## 公约
-
-
-
-## 代码仓库规范
-
-* [Gitlab 使用规范](code-repository/gitlab-usage.md)
-* [Git 版本管理规范](code-repository/git-workflow.md)
-* [Git 提交信息规范](code-repository/git-commit-message.md)
 
 ## 代码规范化
 
