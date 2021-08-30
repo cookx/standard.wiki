@@ -52,8 +52,8 @@
     - js-plugin-template
     - Vue-component-template
 * 组件规范化
-  - [NPM 包管理规范](components/npm-package)
-  - [NPM 私服使用规范](components/npm-private-server)
+  - [NPM 包管理规范](npm-package)
+  - [NPM 私服使用规范](npm-private-server)
   - JavaScript 插件：JS 工具函数 / Fetch / Cordova-plugins / 短信发送
   - Vue 插件：过滤器 / 转场动画 / 路由生成
   - Vue H5 组件库
