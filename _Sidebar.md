@@ -66,22 +66,22 @@
 
 * 数据结构规范化
 
-  - [JavaScript 数据结构规范](data/structure.md)
-  - [REATful API 规范](data/restful-api.md)
+  - [JavaScript 数据结构规范](data-structure)
+  - [REATful API 规范](data-restful-api)
   - 数据存储规范
   - 数据流转规范
   - 数据库设计规范
 * 测试规范化
   - 数据模拟：前端框架内部mock集成
   - 接口展示、模拟与测试平台Yapi
-  - [应用错误监控与报警](test/client-error-monitor.md)
+  - [应用错误监控与报警](test-client-error-monitor)
   - 单元测试 待扩充
   - 集成测试 待扩充
 * 集成发布规范化
   - 开发流程规范
   - 构建与发布规范
-  - [发布流程规范](devops/release-flow.md)
-  - [Jira项目发布任务信息说明](devops/release-pr.md)
+  - [发布流程规范](devops-release-flow)
+  - [Jira项目发布任务信息说明](devops-release-pr)
   - CDN建设与非覆盖式发布
   - 本地Docker构建统一环境
 
