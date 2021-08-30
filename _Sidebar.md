@@ -9,7 +9,7 @@
 
 ## 公约
 
-* [技术选型公约](convention/selection-convention.md)
+* [技术选型公约](技术选型公约)
 
 ## 代码仓库规范
 
