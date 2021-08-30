@@ -9,7 +9,7 @@
   - [Git 提交信息规范](Git提交信息规范)
 * 代码规范化
   * 基础语言规范
-    - [HTML规范](html)
+    - [HTML规范](HTML规范)
     - [HTML-Vue规范](html-vue)
     - [CSS 规范](css)
     - [CSS-BEM 规范](css-bem)
