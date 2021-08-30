@@ -1,15 +1,16 @@
-### 《开发规范》
+### 技术团队开发规范。Standards for development team.  
+- 公约
+  - [技术选型公约](技术选型公约)
+- 项目
+  - [技术需求撰写规范](技术需求撰写规范)
 
-- [技术需求撰写规范](技术需求撰写规范)
 
-# 目录
 
-技术团队开发规范。Standards for development team.  
 [旧版入口](https://standard.zhangling.me)
 
 ## 公约
 
-* [技术选型公约](技术选型公约)
+
 
 ## 代码仓库规范
 
