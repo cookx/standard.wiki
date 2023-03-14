@@ -9,6 +9,9 @@ Welcome to the standard wiki!
 - [ ] 有道笔记同步检测
 - [ ] 缺失规范沉淀
 
+![椰子](https://user-images.githubusercontent.com/27808060/224878492-5425293b-af56-41b7-85b4-c5549e381aa3.png)
+
+
 
 
 ![WeChat14ef93c80fb9e6901ccff565bc4b58ff](assets/WeChat14ef93c80fb9e6901ccff565bc4b58ff.png)
