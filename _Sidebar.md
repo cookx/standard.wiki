@@ -1,4 +1,4 @@
-### 开发规范 [旧版入口](https://standard.zhangling.me)
+### [开发规范](https://zhangling.site/standard/)
 * 公约
   - [技术选型公约](技术选型公约)
 * 开发流程
